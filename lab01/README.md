@@ -99,7 +99,8 @@
 
 ### 4.1. Spine1
 
-```eos
+```
+eos
 configure
 hostname Spine1
 ip routing
@@ -125,6 +126,7 @@ interface Ethernet3
 
 end
 write memory
+
 ```
 
 ### 4.2. Spine2
