@@ -99,8 +99,7 @@
 
 ### 4.1. Spine1
 
-```
-eos
+```eos
 configure
 hostname Spine1
 ip routing
