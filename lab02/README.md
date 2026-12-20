@@ -20,33 +20,7 @@
 
 ### 1.1. Схема сети
 
-```mermaid
-flowchart TB
-    S1["Spine1<br/>Lo1: 10.0.1.0/32"]
-    S2["Spine2<br/>Lo1: 10.0.2.0/32"]
-
-    L3["Leaf3<br/>Lo2: 10.1.0.3/32"]
-    L4["Leaf4<br/>Lo2: 10.1.0.4/32"]
-    L5["Leaf5<br/>Lo2: 10.1.0.5/32"]
-
-    C1["Clt1<br/>10.4.3.11/24"]
-    C2["Clt2<br/>10.4.4.11/24"]
-    C3["Clt3<br/>10.4.5.11/24"]
-    C4["Clt4<br/>10.4.5.12/24"]
-
-    S1 --- L3
-    S1 --- L4
-    S1 --- L5
-
-    S2 --- L3
-    S2 --- L4
-    S2 --- L5
-
-    L3 --- C1
-    L4 --- C2
-    L5 --- C3
-    L5 --- C4
-```
+![Топология лабораторной работы №1](topology.png)
 
 ## 2. План адресации
 
@@ -209,6 +183,16 @@ ip ospf area 0
 end
 wr memory
 ```
+
+## Конфигурации устройств
+
+Конфигурации оборудования приведены в отдельных файлах:
+
+- [Spine1.cfg](configs/Spine1.cfg)
+- [Spine2.cfg](configs/Spine2.cfg)
+- [Leaf3.cfg](configs/Leaf3.cfg)
+- [Leaf4.cfg](configs/Leaf4.cfg)
+- [Leaf5.cfg](configs/Leaf5.cfg)
 
 ## 4. Проверка работы OSPF
 
